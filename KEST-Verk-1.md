@@ -20,4 +20,5 @@
 ![Mynd af uppsetningu windows](https://github.com/fannarfent/KEST2VW05BU-H-t-1-S1-/blob/main/W%20mynd%201.jpg?raw=true)
 ### Hér er það uppsett
 ![Mynd af uppsettu windows stýrikerfi](https://github.com/fannarfent/KEST2VW05BU-H-t-1-S1-/blob/main/W%20mynd%202.jpg?raw=true)
-## Ég var ekki í með mikla erfiðleika með að taka í sundur og setja saman tölvuna, ég hef smá kunnuð við að gera það við mína eigin borðtölvu
+## Smá meira um hvernig það gekk
+### Ég var ekki í með mikla erfiðleika með að taka í sundur og setja saman tölvuna, ég hef smá kunnuð við að gera það við mína eigin borðtölvu. nokkrir hlutir samt komu mér á óvart varðandi það að það er ekkert GPU í þessari tölvu sem sínir að hún sé ágætlega gömul miðað við aðrar.
