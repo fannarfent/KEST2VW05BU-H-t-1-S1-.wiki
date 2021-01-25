@@ -1,5 +1,5 @@
 #  Tölvusamsetning og skýrsla - 5%
-## í þessu Wiki kemyur fram myndir, listi af innihaldi tölvunar og stutt skýrsla um hvernig ég tók og setti hana saman
+## í þessu Wiki koma fram myndir, listi af innihaldi tölvunar og stutt skýrsla um hvernig ég tók og setti hana saman
 # innihalds listi
 * Calibre 300W Powersupply
 * ASrock H97M pro4 móðurborð
@@ -21,4 +21,4 @@
 ### Hér er það uppsett
 ![Mynd af uppsettu windows stýrikerfi](https://github.com/fannarfent/KEST2VW05BU-H-t-1-S1-/blob/main/W%20mynd%202.jpg?raw=true)
 ## Smá meira um hvernig það gekk
-### Ég var ekki í með mikla erfiðleika með að taka í sundur og setja saman tölvuna, ég hef smá kunnuð við að gera það við mína eigin borðtölvu. nokkrir hlutir samt komu mér á óvart varðandi það að það er ekkert GPU í þessari tölvu sem sínir að hún sé ágætlega gömul miðað við aðrar.
+### Ég var ekki í með mikla erfiðleika með að taka í sundur og setja saman tölvuna, ég hef smá kunnuð við að gera það við mína eigin borðtölvu. nokkrir hlutir samt komu mér á óvart varðandi það að það er ekkert GPU í þessari tölvu sem sínir að hún sé ágætlega gömul miðað við aðrar. Ég sá líka það að það vantaði nokkrar skrúfur í tölvuna T.d. til að festa SSDið og powersupplyið.    
