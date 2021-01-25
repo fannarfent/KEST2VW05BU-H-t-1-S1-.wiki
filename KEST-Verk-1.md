@@ -15,8 +15,9 @@
 ![mynd af íhlutum](https://github.com/fannarfent/KEST2VW05BU-H-t-1-S1-/blob/main/t%20mynd%201.jpg?raw=true)
 ### Síðan samsetti ég tölvuna í þessari röð. 
 # Fyrst móðurborð, RAM, vifta, powersupply, SSD og síðan tengdi ég vírana saman við móðurborðið upp á ný, það gekk betur en ég hélt því ég gleymdi að taka mynd af þeim áður en ég byrjaði
-##síðan settum við kæli kremm þegar við gátum og næst reyndi ég að setja upp windows á tölvunni og það gekk mjög vel
+## síðan settum við kæli kremm þegar við gátum og næst reyndi ég að setja upp windows á tölvunni og það gekk mjög vel
 ### hér er uppsetninginn, samt gekk það vel og tölvan virkaði vel nema að hún var ekki að skynja SSDið því ég tengdi það of laust.
 ![Mynd af uppsetningu windows](https://github.com/fannarfent/KEST2VW05BU-H-t-1-S1-/blob/main/W%20mynd%201.jpg?raw=true)
 ### Hér er það uppsett
 ![Mynd af uppsettu windows stýrikerfi](https://github.com/fannarfent/KEST2VW05BU-H-t-1-S1-/blob/main/W%20mynd%202.jpg?raw=true)
+## Ég var ekki í með mikla erfiðleika með að taka í sundur og setja saman tölvuna, ég hef smá kunnuð við að gera það við mína eigin borðtölvu
